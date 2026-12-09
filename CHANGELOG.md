@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.7.1](https://github.com/grafana/mcp-grafana/compare/v2.7.0...v2.7.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **rendering:** reject dashboard variable names that do not start with var- in get_panel_image ([#1839](https://github.com/grafana/mcp-grafana/issues/1839)) ([c617858](https://github.com/grafana/mcp-grafana/commit/c617858e5bd1c46ca6cd30c99c62ce212cf3425c))
+
 ## [2.7.0](https://github.com/grafana/mcp-grafana/compare/v2.6.0...v2.7.0) (2026-12-09)
 
 
